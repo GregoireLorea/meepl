@@ -1,7 +1,8 @@
 {
   "expo": {
-    "name": "plateau",
-    "slug": "plateau",
+    "name": "Meepl",
+    "slug": "meepl",
+    "scheme": "meepl",
     "version": "1.0.0",
     "orientation": "portrait",
     "icon": "./assets/icon.png",
@@ -20,6 +21,10 @@
     },
     "web": {
       "favicon": "./assets/favicon.png"
-    }
+    },
+    "plugins": [
+      "expo-router",
+      "expo-sqlite"
+    ]
   }
 }
